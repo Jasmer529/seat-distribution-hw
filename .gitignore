@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行时产物（数据库与日志）
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.log
+
+# 但 stage2-analysis 里的样本日志是教学材料，必须保留（见 .gitattributes/force-add）
+!stage2-analysis/*.log
+
+# 系统杂项
+.DS_Store
+
+# 工具运行产物
+.cybernetics/
+
+# exercise: Go 客户端构建产物 / OpenResty 运行时目录
+exercise/client-go/simulate_student_go
+exercise/client-go/.gocache/
+exercise/openresty/logs/
+exercise/openresty/*_temp/
+exercise/openresty/seat-openresty.db*
