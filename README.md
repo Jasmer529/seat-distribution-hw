@@ -1,4 +1,4 @@
-# 可扩展订座系统（软件工程作业）
+# 可扩展订座系统（现代软件工程作业）
 
 起点是 [MarchLiu/seat-distribution](https://github.com/MarchLiu/seat-distribution) 的
 `exercise/bootstrap`（MIT License，见 `LICENSE`）。我在它的 `server.py` 上完成了
